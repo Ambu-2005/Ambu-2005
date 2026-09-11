@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi there 👋, I'm Ambadas Kamainor
 
-<!--
-**Ambu-2005/Ambu-2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student & Full-Stack Developer  
+💻 Passionate about building web applications and AI-powered projects  
+🌱 Currently learning and contributing to Open Source
 
-Here are some ideas to get you started:
+## 🚀 Open Source
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Open Source Contributor — Open Source Connect India (OSCI'26)**
+
+- Contributed to the **AI Stock Analyzer** open-source project
+- Fixed a **dark-mode card hover text contrast** bug
+- Fixed **stock search on Enter key** functionality
+- Submitted **PR #232** and **PR #233**
+
+## 🛠️ Skills
+
+- Python
+- JavaScript
+- React.js
+- Node.js with Express.js
+- HTML & CSS
+- SQL
+- Mongo DB
+- Git & GitHub
+
+## 📌 Featured Projects
+
+- **AI Stock Analyzer** — React + Flask stock analysis application
+- **EPFO Buddy** — Web application for EPFO-related services
+- **Lifeline AI** — AI-powered road incident management
+- **NagrikSeva AI** — AI-powered municipal grievance portal
+
+## 🔗 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/ambadas-kamainor
+- GitHub: https://github.com/Ambu-2005
+
+---
+
+⭐ Thanks for visiting my profile!
