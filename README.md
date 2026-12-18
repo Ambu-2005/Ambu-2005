@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Ambadas Kamainor
 
-🎓 Student & Full-Stack Developer  
+🎓 Student & Full-Stack Developer With GenAI Developer
 💻 Passionate about building web applications and AI-powered projects  
 🌱 Currently learning and contributing to Open Source
 
